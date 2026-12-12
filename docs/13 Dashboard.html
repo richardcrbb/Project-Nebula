@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Nebula</title>
+  <link rel="icon" href="./images/favicon.png">
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Notch:wght@200..700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" />
+  </head>
+
+<body>
+  <div id="sidebar"></div>
+  <main class="main-content">
+    <section class="intro backup">
+      <h1>Dashboard</h1>
+      <p>Connect to your server via ssh.</p>
+      <p>Create your project's directory inside your @conf-files subvolume:</p>
+      <pre class="commands">sudo mkdir -p /mnt/subvolumes/conf-files/dashboard</pre>
+      <p>Create your database directory:</p>
+      <pre class="commands">sudo mkdir -p /mnt/subvolumes/conf-files/dashboard/databases</pre>
+    </section>
+  </main>
+  <script src="./scripts/0-sidebar-collapseButton.js"></script>
+  <script src="./scripts/11-nextcloud.js"></script>
+</body>
+
+</html>
